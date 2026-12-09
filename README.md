@@ -69,3 +69,9 @@ Standard SVD-based TFTVs require $\mathcal{O}(d^3)$ singular value decomposition
   doi          = {10.5281/zenodo.25010128},
   url          = {https://doi.org/10.5281/zenodo.25010128}
 }
+```
+
+## License
+
+* **Source Code & Notebooks:** [MIT License](./LICENSE) © 2026 Douglas John Lemes.
+* **Manuscript & Figures (`Bi_Null_Gram_TFTV.pdf`):** Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) © 2026 Douglas John Lemes.
