@@ -64,5 +64,5 @@ Standard SVD-based TFTVs require $\mathcal{O}(d^3)$ singular value decomposition
   title        = {Bi-Null Gram Training-Free Task Vectors: SVD-Free Subspace-Shielded Weight Editing for Compositional LLM Control},
   year         = {2026},
   month        = dec,
-  url          = {[https://github.com/douglaslemes1/bi-null-gram-tftv](https://github.com/douglaslemes1/bi-null-gram-tftv)}
+  url          = {https://github.com/douglaslemes1/bi-null-gram-tftv}
 }
