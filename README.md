@@ -5,7 +5,7 @@
 **Author:** Douglas John Lemes ([@douglaslemes1](https://github.com/douglaslemes1))  
 📄 **[Read the Full Technical Paper (PDF)](./Bi_Null_Gram_TFTV.pdf)** | 💻 **[Reproducible Colab Notebook (.ipynb)](./Untitled0.ipynb)**
 
-<!-- COLE O BADGE DO ZENODO DOI AQUI APÓS PUBLICAR A RELEASE -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25010128.svg)](https://doi.org/10.5281/zenodo.25010128)
 
 ---
 
@@ -64,5 +64,8 @@ Standard SVD-based TFTVs require $\mathcal{O}(d^3)$ singular value decomposition
   title        = {Bi-Null Gram Training-Free Task Vectors: SVD-Free Subspace-Shielded Weight Editing for Compositional LLM Control},
   year         = {2026},
   month        = dec,
-  url          = {https://github.com/douglaslemes1/bi-null-gram-tftv}
+  publisher    = {Zenodo},
+  version      = {v1.0.0},
+  doi          = {10.5281/zenodo.25010128},
+  url          = {https://doi.org/10.5281/zenodo.25010128}
 }
